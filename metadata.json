@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Hệ Thống Quản Lý Và Đăng Ký Sử Dụng Phòng Học",
+  "description": "Hệ thống quản lý phòng học, tra cứu, đăng ký sử dụng, phê duyệt yêu cầu và báo cáo thống kê theo thiết kế phân tích hệ thống.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
